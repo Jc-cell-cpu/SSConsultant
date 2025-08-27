@@ -135,7 +135,7 @@ html {
         <ErrorBoundary>
           <ThemeProvider
             attribute="class"
-            defaultTheme="light"
+            defaultTheme="dark"
             enableSystem
             disableTransitionOnChange
           >
